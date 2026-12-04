@@ -13,6 +13,10 @@
 - Write self-documenting code: name things so intent is readable without a comment.
 - Do not write comments that restate what the code already says.
 
+## Git
+
+- Create worktrees under `.git/worktree`.
+
 ## Opinion requests
 
 - When I ask you about your opinion or thought, it means: discuss, don't implement.
