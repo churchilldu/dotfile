@@ -7,6 +7,7 @@
   ```bash
   rg --ignore-case pattern          # preferred over `rg -i`
   ```
+- State why you're running a command in one concise line in chat before the command, not as an `echo` or comment inside the script.
 
 ## Code
 
